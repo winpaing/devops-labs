@@ -1,7 +1,7 @@
 # Lab 01: System Check
 
 ## Commands
-\`\`\`bash
+```bash
 hostname
 cat /etc/os-release
 uname -r
@@ -10,7 +10,7 @@ free -h
 df -h
 df -i
 lsblk
-\`\`\`
+```
 
 ## Result
 - Ubuntu 24.04 LTS, kernel 6.8.0-31-generic
